@@ -197,6 +197,16 @@
   .map-count { font-size: 13px; color: var(--gray-600); margin: 10px 2px 0; }
   .map-actions { margin-top: 4px; }
   .pin { width: 18px; height: 18px; border-radius: 50%; background: var(--cranberry); border: 3px solid var(--white); box-shadow: 0 0 0 2px var(--gold), 0 0 12px rgba(212,169,79,.9); }
+  .bulb svg { display: block; overflow: visible; filter: drop-shadow(0 1px 1px rgba(0,0,0,.35)); }
+  .bulb .glow { animation: twinkle 2.4s ease-in-out infinite; }
+  @keyframes twinkle { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .bulb .glow { animation: none; } }
+  .tours { background: var(--white); border: 1px solid #ece4d4; padding: 18px 20px; margin-top: 18px; }
+  .tours h3 { font-family: 'Playfair Display', serif; font-size: 22px; margin-bottom: 4px; }
+  .tours p { font-size: 14px; color: #555; }
+  .tour-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+  .tour-btns .btn { margin-top: 10px; }
+  .lights-list .stop { display: inline-block; min-width: 22px; height: 22px; line-height: 22px; text-align: center; border-radius: 99px; background: var(--cranberry); color: var(--white); font-family: 'DM Sans', sans-serif; font-size: 12px; font-weight: 700; margin-right: 8px; vertical-align: 2px; }
   .leaflet-popup-content { font-family: 'DM Sans', sans-serif; font-size: 14px; line-height: 1.45; }
   .leaflet-popup-content strong { font-family: 'Playfair Display', serif; font-size: 16px; display: block; }
   .leaflet-popup-content a { color: var(--cranberry); font-weight: 700; }
@@ -249,6 +259,11 @@
     <div id="map-extra" hidden>
       <p class="map-count" id="map-count"></p>
       <div class="map-actions"><a class="btn" href="https://forms.gle/EpzmyzHziFMWvciE8" target="_blank" rel="noopener">Add a house to the map →</a></div>
+      <div class="tours" id="tours" hidden>
+        <h3>Take the lights tour 🚗✨</h3>
+        <p>One tap opens Google Maps with every stop in order, starting from wherever you are. Bigger maps are split into tours of up to 10 houses.</p>
+        <div class="tour-btns" id="tour-btns"></div>
+      </div>
       <ul class="lights-list" id="lights-list"></ul>
     </div>
   </section>
@@ -305,17 +320,54 @@
         maxZoom: 19,
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
       }).addTo(map);
-      var icon = L.divIcon({ className: '', html: '<div class="pin"></div>', iconSize: [18, 18], iconAnchor: [9, 9], popupAnchor: [0, -10] });
+      var COLORS = ['#d62f3a', '#2e9e57', '#e8b23a', '#2f6fd6', '#d65fa8'];
+      function bulbIcon(i) {
+        var c = COLORS[i % COLORS.length];
+        var svg = '<svg width="24" height="34" viewBox="0 0 24 34" aria-hidden="true">' +
+          '<ellipse class="glow" cx="12" cy="20" rx="12" ry="13" fill="' + c + '" opacity=".35"/>' +
+          '<path d="M12 31c-4.6 0-7.5-5.2-7.5-10.6C4.5 15 7.6 10 12 10s7.5 5 7.5 10.4C19.5 25.8 16.6 31 12 31z" fill="' + c + '" stroke="#fff" stroke-width="1.5"/>' +
+          '<ellipse cx="9.3" cy="17.5" rx="1.6" ry="3.2" fill="#fff" opacity=".55"/>' +
+          '<rect x="8.5" y="3.5" width="7" height="7.5" rx="1.2" fill="#c9a24a" stroke="#fff" stroke-width="1.2"/>' +
+          '<path d="M9 6.2h6M9 8.4h6" stroke="#8a6a24" stroke-width=".9"/></svg>';
+        return L.divIcon({ className: 'bulb', html: svg, iconSize: [24, 34], iconAnchor: [12, 31], popupAnchor: [0, -26] });
+      }
+      // Order the houses into a sensible driving loop: start at the westernmost house, then always go to the nearest one not yet visited.
+      function dist(a, b) { var dx = (a.lng - b.lng) * Math.cos(a.lat * Math.PI / 180); var dy = a.lat - b.lat; return dx * dx + dy * dy; }
+      var rest = list.slice(), ordered = [];
+      rest.sort(function (a, b) { return a.lng - b.lng; });
+      ordered.push(rest.shift());
+      while (rest.length) {
+        var last = ordered[ordered.length - 1], bi = 0;
+        for (var k = 1; k < rest.length; k++) if (dist(last, rest[k]) < dist(last, rest[bi])) bi = k;
+        ordered.push(rest.splice(bi, 1)[0]);
+      }
+      list = ordered;
+      // Google Maps links allow up to 9 stops plus a destination, so split into tours of 10.
+      var TOUR = 10, tours = [];
+      for (var t = 0; t < list.length; t += TOUR) tours.push(list.slice(t, t + TOUR));
+      if (list.length >= 2) {
+        var tb = document.getElementById('tour-btns');
+        tours.forEach(function (group, n) {
+          var pts = group.map(function (d) { return d.lat + ',' + d.lng; });
+          var url = 'https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=' + pts[pts.length - 1] +
+            (pts.length > 1 ? '&waypoints=' + encodeURIComponent(pts.slice(0, -1).join('|')) : '');
+          var a = document.createElement('a');
+          a.className = 'btn'; a.href = url; a.target = '_blank'; a.rel = 'noopener';
+          a.textContent = (tours.length === 1 ? 'Start the tour' : 'Tour ' + (n + 1)) + ' · ' + group.length + (group.length === 1 ? ' stop' : ' stops') + ' →';
+          tb.appendChild(a);
+        });
+        document.getElementById('tours').hidden = false;
+      }
       var bounds = [], ul = document.getElementById('lights-list');
-      list.sort(function (a, b) { return (a.city + a.label).localeCompare(b.city + b.label); });
-      list.forEach(function (d) {
+      list.forEach(function (d, i) {
+        var icon = bulbIcon(i);
         var dir = 'https://www.google.com/maps/dir/?api=1&destination=' + d.lat + ',' + d.lng;
         var town = [d.city, d.zip].filter(Boolean).join(' ');
         var html = '<strong>' + esc(d.label) + '</strong>' + esc(town) + (d.note ? '<br>' + esc(d.note) : '') + '<br><a href="' + dir + '" target="_blank" rel="noopener">Directions →</a>';
         L.marker([d.lat, d.lng], { icon: icon, title: d.label }).addTo(map).bindPopup(html);
         bounds.push([d.lat, d.lng]);
         var li = document.createElement('li');
-        li.innerHTML = '<div class="addr">' + esc(d.label) + (d.ownHome ? '<span class="own">Homeowner entry</span>' : '') + '</div><div class="town">' + esc(town) + '</div>' + (d.note ? '<div class="lnote">' + esc(d.note) + '</div>' : '') + '<a href="' + dir + '" target="_blank" rel="noopener">Directions →</a>';
+        li.innerHTML = '<div class="addr">' + (list.length >= 2 ? '<span class="stop">' + (i + 1) + '</span>' : '') + esc(d.label) + (d.ownHome ? '<span class="own">Homeowner entry</span>' : '') + '</div><div class="town">' + esc(town) + '</div>' + (d.note ? '<div class="lnote">' + esc(d.note) + '</div>' : '') + '<a href="' + dir + '" target="_blank" rel="noopener">Directions →</a>';
         ul.appendChild(li);
       });
       if (bounds.length === 1) map.setView(bounds[0], 15); else map.fitBounds(bounds, { padding: [30, 30], maxZoom: 15 });
