@@ -52,7 +52,7 @@ Type the correct Lat/Lng in that row (right-click the spot in Google Maps to cop
 
 | What | Where |
 |---|---|
-| Form | https://forms.gle/fzzBVC4wTnAoD5KC8 |
+| Form | https://forms.gle/EpzmyzHziFMWvciE8 |
 | Responses sheet | The sheet linked in step 1 (in the Google account that owns the form) |
 | Script source | `apps-script/holiday-lights-map.gs` in the GitHub repo |
 | Published data | `Published/data/holiday-lights.json` |
