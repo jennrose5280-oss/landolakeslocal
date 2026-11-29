@@ -343,14 +343,22 @@
         ordered.push(rest.splice(bi, 1)[0]);
       }
       list = ordered;
+      // Send Google Maps the street address when we have one (more accurate than coordinates,
+      // which Google can snap to a neighboring street). Falls back to coordinates for Public Labels.
+      function navTarget(d) {
+        if (/^\d+\s+\S/.test(String(d.label || '').trim())) {
+          return [d.label, d.city, ('FL ' + (d.zip || '')).trim()].filter(Boolean).join(', ');
+        }
+        return d.lat + ',' + d.lng;
+      }
       // Google Maps links allow up to 9 stops plus a destination, so split into tours of 10.
       var TOUR = 10, tours = [];
       for (var t = 0; t < list.length; t += TOUR) tours.push(list.slice(t, t + TOUR));
       if (list.length >= 2) {
         var tb = document.getElementById('tour-btns');
         tours.forEach(function (group, n) {
-          var pts = group.map(function (d) { return d.lat + ',' + d.lng; });
-          var url = 'https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=' + pts[pts.length - 1] +
+          var pts = group.map(navTarget);
+          var url = 'https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=' + encodeURIComponent(pts[pts.length - 1]) +
             (pts.length > 1 ? '&waypoints=' + encodeURIComponent(pts.slice(0, -1).join('|')) : '');
           var a = document.createElement('a');
           a.className = 'btn'; a.href = url; a.target = '_blank'; a.rel = 'noopener';
@@ -362,7 +370,7 @@
       var bounds = [], ul = document.getElementById('lights-list');
       list.forEach(function (d, i) {
         var icon = bulbIcon(i);
-        var dir = 'https://www.google.com/maps/dir/?api=1&destination=' + d.lat + ',' + d.lng;
+        var dir = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(navTarget(d));
         var town = [d.city, d.zip].filter(Boolean).join(' ');
         var html = '<strong>' + esc(d.label) + '</strong>' + esc(town) + (d.note ? '<br>' + esc(d.note) : '') + '<br><a href="' + dir + '" target="_blank" rel="noopener">Directions →</a>';
         L.marker([d.lat, d.lng], { icon: icon, title: d.label }).addTo(map).bindPopup(html);
