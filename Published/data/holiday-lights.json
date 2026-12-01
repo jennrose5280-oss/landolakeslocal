@@ -1,4 +1,32 @@
 {
-  "updated": null,
-  "displays": []
+  "updated": "2026-11-30T02:21:16.230Z",
+  "displays": [
+    {
+      "label": "16129 Livingston Ave",
+      "city": "Lutz",
+      "zip": "33559",
+      "lat": 28.103018,
+      "lng": -82.429722,
+      "note": "",
+      "ownHome": false
+    },
+    {
+      "label": "8107 Bird Whistle Ln",
+      "city": "Land O Lakes",
+      "zip": "34637",
+      "lat": 28.275387,
+      "lng": -82.456168,
+      "note": "",
+      "ownHome": false
+    },
+    {
+      "label": "1904 Woodcut drive",
+      "city": "Lutz",
+      "zip": "33559",
+      "lat": 28.184472,
+      "lng": -82.410501,
+      "note": "",
+      "ownHome": true
+    }
+  ]
 }

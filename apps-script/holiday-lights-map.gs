@@ -31,8 +31,12 @@ function onOpen() {
 }
 
 function getSheet_() {
-  // The form writes to the first tab ("Form Responses 1").
-  return SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
+  // Use the tab the form writes to ("Form Responses 1"), even if other tabs are moved in front of it.
+  var sheets = SpreadsheetApp.getActiveSpreadsheet().getSheets();
+  for (var i = 0; i < sheets.length; i++) {
+    if (sheets[i].getName().indexOf('Form Responses') === 0) return sheets[i];
+  }
+  return sheets[0];
 }
 
 function headerMap_(sheet) {
