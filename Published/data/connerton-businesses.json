@@ -1870,5 +1870,57 @@
     },
     "featured": false,
     "approved": true
+  },
+  {
+    "businessName": "Pro On The Go Locksmith",
+    "category": "Home Services & Trades (Ie: HVAC, Plumbing, Handyman, Electrician, Etc.)",
+    "description": "Mobile locksmith serving Land O' Lakes and Pasco County — car keys, key fobs, spare keys, car lockouts and ignition work. Mobile service, no public office; open Monday–Saturday 5:00 AM–8:00 PM, closed Sunday — call 813-534-2911.",
+    "ownerName": "Jerry Paneto Rivera",
+    "address": "",
+    "phone": "813-534-2911",
+    "email": "proonthegolocksmith@gmail.com",
+    "website": "https://proonthegolocksmith.com",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "",
+    "serviceArea": "Land O' Lakes / Pasco County (also Hillsborough, Pinellas, Hernando and Polk)",
+    "timestamp": "2026-11-30T16:34:24.593Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": false,
+      "firstResponder": false,
+      "connertonResident": false
+    },
+    "featured": false,
+    "approved": true
+  },
+  {
+    "businessName": "Riverside Paver Sealing",
+    "category": "Home Improvement (Remodeling, Flooring, Cabinetry, Fencing, Patios, Windows, Etc)",
+    "description": "Riverside Paver Sealing cleans, sands and seals brick pavers, travertine, marble and other natural stone around pools, patios and driveways. Free estimates: call (813) 406-0399.",
+    "ownerName": "Wayne Wilson",
+    "address": "",
+    "phone": "(813) 406-0399",
+    "email": "riversideseal@gmail.com",
+    "website": "https://riversideseal.com",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "",
+    "serviceArea": "Land O Lakes, Wesley Chapel, Tampa Bay, Sarasota, Lakewood Ranch, Bradenton",
+    "timestamp": "2026-12-01T03:32:09.058Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": false,
+      "firstResponder": false,
+      "connertonResident": false
+    },
+    "featured": false,
+    "approved": true
   }
 ]
