@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T20:51:03.801Z",
+  "updated": "2026-12-02T11:04:37.800Z",
   "displays": [
     {
       "label": "16129 Livingston Ave",
@@ -43,6 +43,15 @@
       "zip": "34639",
       "lat": 28.217826,
       "lng": -82.43919,
+      "note": "",
+      "ownHome": false
+    },
+    {
+      "label": "Ballastone drive",
+      "city": "Land o lakes",
+      "zip": "34638",
+      "lat": 28.211602,
+      "lng": -82.482856,
       "note": "",
       "ownHome": false
     }
