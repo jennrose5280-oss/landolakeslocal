@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T11:04:37.800Z",
+  "updated": "2026-12-02T19:38:54.498Z",
   "displays": [
     {
       "label": "16129 Livingston Ave",
@@ -47,11 +47,20 @@
       "ownHome": false
     },
     {
-      "label": "Ballastone drive",
+      "label": "Ballastone Drive",
       "city": "Land o lakes",
       "zip": "34638",
       "lat": 28.211602,
       "lng": -82.482856,
+      "note": "",
+      "ownHome": false
+    },
+    {
+      "label": "1510 Waterwood Dr",
+      "city": "Lutz",
+      "zip": "33559",
+      "lat": 28.178816,
+      "lng": -82.424988,
       "note": "",
       "ownHome": false
     }
