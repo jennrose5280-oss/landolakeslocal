@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T02:21:16.230Z",
+  "updated": "2026-12-02T19:38:54.498Z",
   "displays": [
     {
       "label": "16129 Livingston Ave",
@@ -27,6 +27,42 @@
       "lng": -82.410501,
       "note": "",
       "ownHome": true
+    },
+    {
+      "label": "4642 Kenny Court",
+      "city": "Land o lakes",
+      "zip": "34638",
+      "lat": 28.224934,
+      "lng": -82.452201,
+      "note": "",
+      "ownHome": true
+    },
+    {
+      "label": "22748 Sills Lp",
+      "city": "Land O’ Lakes",
+      "zip": "34639",
+      "lat": 28.217826,
+      "lng": -82.43919,
+      "note": "",
+      "ownHome": false
+    },
+    {
+      "label": "Ballastone Drive",
+      "city": "Land o lakes",
+      "zip": "34638",
+      "lat": 28.211602,
+      "lng": -82.482856,
+      "note": "",
+      "ownHome": false
+    },
+    {
+      "label": "1510 Waterwood Dr",
+      "city": "Lutz",
+      "zip": "33559",
+      "lat": 28.178816,
+      "lng": -82.424988,
+      "note": "",
+      "ownHome": false
     }
   ]
 }
