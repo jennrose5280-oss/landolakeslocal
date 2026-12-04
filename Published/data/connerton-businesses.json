@@ -1922,5 +1922,31 @@
     },
     "featured": false,
     "approved": true
+  },
+  {
+    "businessName": "JAPA HOT YOGA",
+    "category": "Health & Wellness (Fitness Trainers, Counselors/ Therapists, Nutrition Coaches, Massage Therapists, Etc)",
+    "description": "Japa Hot Yoga is a full spectrum, infrared enriched flicker free lighting for improved metabolism, energy, recovery, mood, and overall well-being. With unique methodology merges modern science, like heart rate variability, breath mechanics, and neuroplasticity — with timeless yoga teachings to rewire patterns, regulate physiology, and spark transformation.",
+    "ownerName": "Sheryl Utal",
+    "address": "",
+    "phone": "(813) 431-8033",
+    "email": "team@japahotyoga.com",
+    "website": "https://japahotyoga.com",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "https://www.instagram.com/japahotyoga?gwpx=NmpqcmJzbTVxYmc4",
+    "serviceArea": "",
+    "timestamp": "2026-12-02T18:33:57.128Z",
+    "badges": {
+      "connertonResident": true,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": true,
+      "firstResponder": false,
+      "connertonResident": false
+    },
+    "featured": false,
+    "approved": true
   }
 ]
