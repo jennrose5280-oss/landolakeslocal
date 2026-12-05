@@ -1,13 +1,13 @@
 {
  "guide": "Published/guides/holiday-events-2026/index.html",
- "howToUpdate": "When an organizer (or 2+ reputable local outlets) publishes a 2026 date, rewrite that event's cardHtml with the real date (mon = 3-letter month, day = number), swap the 'tba' pill for <span class=\"pill ok\">2026 confirmed</span>, insert it into the #happenings list in date order, add a schema.org Event to the JSON-LD, update the 'Last updated' line, set status to 'published' here.",
+ "howToUpdate": "When an organizer (or 2+ reputable local outlets) publishes a 2026 date, rewrite that event's cardHtml with the real date (mon = 3-letter month, day = number), swap the 'tba' pill for <span class=\"pill ok\">2026 confirmed</span>, insert it into the #happenings list in date order, add a schema.org Event to the JSON-LD, update the 'Last updated' line, set status to 'published' here. Remove cards (and their JSON-LD) once a single-day event has passed; keep multi-day/ongoing events until their run ends (Jenn, 2026-12-05).",
  "events": [
   {
    "name": "Tiki Cove Ski Show & Boat Parade",
    "officialLink": "https://www.facebook.com/thetikicove/",
    "status": "unconfirmed",
    "cardHtml": "      <article class=\"event\">\n        <div class=\"date\"><div class=\"mon\">DEC</div><div class=\"day soft\">Wknd before Xmas</div></div>\n        <div>\n          <h3>Tiki Cove Ski Show &amp; Boat Parade</h3>\n          <div class=\"meta\">Land O' Lakes</div>\n          <p class=\"desc\">Our own lakeside lighted boat parade with a ski show \u2014 held Saturday, Dec. 20 last year. Watch their page for this year's date.</p>\n          <div class=\"row\"><span class=\"pill pasco\">Land O' Lakes</span><span class=\"pill tba\">2026 date TBA</span><a class=\"more\" href=\"https://www.facebook.com/thetikicove/\" target=\"_blank\" rel=\"noopener\">Tiki Cove on Facebook \u2192</a></div>\n        </div>\n      </article>\n",
-   "note": "2026-11-17: Holiday Water Ski Show (Tampa Bay Water Ski Show Team) confirmed for Sun Nov 29, 2026, 1 PM, via the organizer's Facebook event (Jenn sent screenshot); added to page. Boat parade date still TBA. | 2026-11-23: no new confirmed sources. | 2026-11-26: no new confirmed sources. | 2026-12-03: no 2026 boat parade date found (not on Florida Rambler's 2026 calendar, updated Nov 30)."
+   "note": "2026-11-17: Holiday Water Ski Show (Tampa Bay Water Ski Show Team) confirmed for Sun Nov 29, 2026, 1 PM, via the organizer's Facebook event (Jenn sent screenshot); added to page. Boat parade date still TBA. | 2026-11-23: no new confirmed sources. | 2026-11-26: no new confirmed sources. | 2026-12-03: no 2026 boat parade date found (not on Florida Rambler's 2026 calendar, updated Nov 30). | 2026-12-05: Nov 29 ski show card removed (past) at Jenn's request; boat parade still watched."
   },
   {
    "name": "Community Christmas at Heritage Park",
@@ -48,16 +48,18 @@
   {
    "name": "St. Pete Santa Parade & Tree Lighting",
    "officialLink": "https://stpeteparksrec.org/holidayevents",
-   "status": "published",
+   "status": "removed (past)",
    "cardHtml": "      <article class=\"event\">\n        <div class=\"date\"><div class=\"mon\">NOV</div><div class=\"day soft\">Sat after Thanks&shy;giving</div></div>\n        <div>\n          <h3>St. Pete Santa Parade &amp; Tree Lighting</h3>\n          <div class=\"meta\">Downtown St. Petersburg &middot; 6:30 PM</div>\n          <p class=\"desc\">An illuminated night parade from Albert Whitted Park along Bayshore Dr., followed by the tree lighting in North Straub Park.</p>\n          <div class=\"row\"><span class=\"pill free\">Free</span><span class=\"pill tba\">2026 date TBA</span><a class=\"more\" href=\"https://stpeteparksrec.org/holidayevents\" target=\"_blank\" rel=\"noopener\">Official info \u2192</a></div>\n        </div>\n      </article>\n",
-   "publishedOn": "2026-11-09"
+   "publishedOn": "2026-11-09",
+   "note": "2026-12-05: event date passed; card removed at Jenn's request."
   },
   {
    "name": "Dade City Christmas Parade",
    "officialLink": "https://pioneerfloridamuseum.org",
-   "status": "published",
+   "status": "removed (past)",
    "cardHtml": "      <article class=\"event\">\n        <div class=\"date\"><div class=\"mon\">DEC</div><div class=\"day soft\">1st Friday</div></div>\n        <div>\n          <h3>Dade City Christmas Parade</h3>\n          <div class=\"meta\">Downtown Dade City &middot; 7th St from MLK Blvd to Church Ave &middot; 7 PM</div>\n          <p class=\"desc\">A small-town night parade with a focus on kids, organized by the Pioneer Florida Museum. Held Friday, Dec. 5 last year.</p>\n          <div class=\"row\"><span class=\"pill pasco\">Pasco</span><span class=\"pill free\">Free</span><span class=\"pill tba\">2026 date TBA</span><a class=\"more\" href=\"https://pioneerfloridamuseum.org\" target=\"_blank\" rel=\"noopener\">Official info \u2192</a></div>\n        </div>\n      </article>\n",
-   "publishedOn": "2026-11-09"
+   "publishedOn": "2026-11-09",
+   "note": "2026-12-05: event date passed; card removed at Jenn's request."
   },
   {
    "name": "Zephyrhills Festival of Lights & Christmas Parade",
@@ -119,9 +121,10 @@
   {
    "name": "Tarpon Springs Illuminated Holiday Boat Parade",
    "officialLink": "https://spongedocks.net",
-   "status": "published",
+   "status": "removed (past)",
    "cardHtml": "      <article class=\"event\">\n        <div class=\"date\"><div class=\"mon\">DEC</div><div class=\"day soft\">Mid-Dec Fri</div></div>\n        <div>\n          <h3>Tarpon Springs Illuminated Holiday Boat Parade</h3>\n          <div class=\"meta\">Tarpon Springs &middot; Craig Park, Spring Bayou &amp; the Sponge Docks &middot; 7 PM</div>\n          <p class=\"desc\">Lighted boats through the bayous \u2014 make a night of it with dinner at the Sponge Docks. Held Friday, Dec. 12 last year.</p>\n          <div class=\"row\"><span class=\"pill tba\">2026 date TBA</span><a class=\"more\" href=\"https://spongedocks.net\" target=\"_blank\" rel=\"noopener\">Official info \u2192</a></div>\n        </div>\n      </article>\n",
-   "publishedOn": "2026-11-09"
+   "publishedOn": "2026-11-09",
+   "note": "2026-12-05: event date passed; card removed at Jenn's request."
   },
   {
    "name": "Clearwater Yacht Club Holiday Boat Parade",
