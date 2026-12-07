@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:35:18.682Z",
+  "updated": "2026-12-07T02:28:28.724Z",
   "displays": [
     {
       "label": "16129 Livingston Ave",
@@ -47,15 +47,6 @@
       "ownHome": false
     },
     {
-      "label": "Ballastone Drive",
-      "city": "Land o lakes",
-      "zip": "34638",
-      "lat": 28.211602,
-      "lng": -82.482856,
-      "note": "",
-      "ownHome": false
-    },
-    {
       "label": "1510 Waterwood Dr",
       "city": "Lutz",
       "zip": "33559",
@@ -70,6 +61,15 @@
       "zip": "34639",
       "lat": 28.221605,
       "lng": -82.437723,
+      "note": "",
+      "ownHome": true
+    },
+    {
+      "label": "7812 Painted Sky Pl",
+      "city": "Land o lakes",
+      "zip": "34637",
+      "lat": 28.276151,
+      "lng": -82.444763,
       "note": "",
       "ownHome": true
     }
