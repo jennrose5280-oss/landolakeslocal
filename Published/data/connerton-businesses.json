@@ -1948,5 +1948,31 @@
     },
     "featured": false,
     "approved": true
+  },
+  {
+    "businessName": "Pasco Pool Service LLC",
+    "category": "Outdoor Services (Ie: Landscaping, Pool Builder/ Maintenance, Tree Service, Etc)",
+    "description": "Family-owned weekly cleaning for residential saltwater and chlorine pools in Land O’ Lakes. Call to request a free pool assessment.",
+    "ownerName": "Joe Massa",
+    "address": "",
+    "phone": "727-804-6078",
+    "email": "info@pascopoolservice.com",
+    "website": "https://pascopoolservice.com/",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "",
+    "serviceArea": "Land O’ Lakes and nearby communities in Pasco County, northern Pinellas, and Hernando.",
+    "timestamp": "2026-12-10T21:22:29.085Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": false,
+      "firstResponder": false,
+      "connertonResident": false
+    },
+    "featured": false,
+    "approved": true
   }
 ]
