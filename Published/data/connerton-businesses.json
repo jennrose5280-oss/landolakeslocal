@@ -1974,5 +1974,31 @@
     },
     "featured": false,
     "approved": true
+  },
+  {
+    "businessName": "Done Right Auto Glass",
+    "category": "Other/ Not Listed (Please Provide Details In Next Question)",
+    "description": "Mobile auto glass replacement and windshield chip repair across Tampa Bay - Hillsborough, Pinellas, Pasco and Hernando. We come to your home or work. Insurance claims handled. Text or call 727-608-0696. Hablamos espanol.",
+    "ownerName": "Alexander Arango",
+    "address": "",
+    "phone": "727-608-0696",
+    "email": "donerightautoglassfl@gmail.com",
+    "website": "https://donerightautoglassflorida.com/",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "",
+    "serviceArea": "Land O Lakes / greater Tampa Bay: Hillsborough, Pinellas, Pasco and Hernando counties (mobile, no walk-in shop)",
+    "timestamp": "2026-12-11T16:29:17.578Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": false,
+      "firstResponder": false,
+      "connertonResident": false
+    },
+    "featured": false,
+    "approved": true
   }
 ]
