@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pasco Growth: What's Being Built Around Land O' Lakes | Land O' Lakes Local</title>
+<meta name="description" content="Weekly plain-English updates on rezonings, new subdivisions, commercial projects and road work around Land O' Lakes, Lutz, Odessa and Wesley Chapel in Pasco County, FL, with a map of every project we track.">
+<link rel="canonical" href="https://landolakeslocal.com/pasco-growth/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pasco Growth: What's Being Built Around Land O' Lakes">
+<meta property="og:description" content="Rezonings, subdivisions, shops and road projects around Land O' Lakes, in plain English. Updated weekly from public county records.">
+<meta property="og:url" content="https://landolakeslocal.com/pasco-growth/">
+<meta property="og:site_name" content="Land O' Lakes Local">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Pasco Growth",
+  "description": "Weekly updates on new development around Land O' Lakes and Pasco County, FL.",
+  "url": "https://landolakeslocal.com/pasco-growth/",
+  "publisher": { "@type": "Organization", "name": "Land O' Lakes Local", "url": "https://landolakeslocal.com/" },
+  "about": [ { "@type": "Place", "name": "Land O' Lakes, Florida" }, { "@type": "Place", "name": "Pasco County, Florida" } ]
+}
+</script>
+<style>
+  :root {
+    --navy: #23354e; --navy-deep: #1a283b;
+    --pink: #f2b6c1; --pink-dark: #d4829a;
+    --teal: #3fa7a0; --teal-dark: #2a7a75;
+    --black: #111111; --off-black: #1e1e1e; --white: #ffffff;
+    --paper: #f7f8fa; --gray-200: #e4e4e4; --gray-600: #555;
+    --st-proposed: #8a8f98; --st-review: #23354e; --st-hearing: #2a7a75; --st-approved: #2e7d32;
+    --st-denied: #b3261e; --st-continued: #b5651d; --st-construction: #6a4c93;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--paper); color: var(--black); line-height: 1.6; }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 clamp(16px, 5vw, 48px); }
+  nav { background: var(--black); padding: 0 clamp(16px, 5vw, 72px); display: flex; align-items: center; justify-content: space-between; height: 60px; position: sticky; top: 0; z-index: 1000; }
+  .nav-logo { font-family: 'Playfair Display', serif; font-size: 17px; font-weight: 600; color: var(--white); text-decoration: none; }
+  .nav-logo span { color: var(--pink); }
+  .nav-links { display: flex; gap: 26px; align-items: center; list-style: none; }
+  .nav-links a { font-size: 13px; font-weight: 500; color: rgba(255,255,255,0.55); text-decoration: none; }
+  .nav-links a:hover, .nav-links a.active { color: var(--white); }
+  .nav-cta { background: var(--pink) !important; color: var(--black) !important; padding: 7px 16px; border-radius: 99px; font-size: 12px !important; font-weight: 700 !important; white-space: nowrap; }
+
+  .hero { background: var(--navy); color: var(--white); padding: clamp(40px, 7vw, 72px) 0 clamp(32px, 5vw, 52px); border-bottom: 6px solid var(--teal); }
+  .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; color: var(--pink); }
+  .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(32px, 6vw, 54px); line-height: 1.08; margin-top: 8px; }
+  .hero h1 em { color: var(--pink); font-style: italic; }
+  .hero p { max-width: 640px; margin-top: 14px; color: rgba(255,255,255,.85); font-size: 17px; }
+  .byline { margin-top: 18px; font-size: 13px; color: rgba(255,255,255,.7); }
+
+  section { padding: 36px 0 8px; }
+  h2 { font-family: 'Playfair Display', serif; font-size: clamp(24px, 4vw, 32px); line-height: 1.2; margin-bottom: 12px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
+  .filters button { font: inherit; font-size: 12px; font-weight: 700; border: 1.5px solid var(--navy); background: var(--white); color: var(--navy); border-radius: 99px; padding: 6px 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+  .filters button[aria-pressed="true"] { background: var(--navy); color: var(--white); }
+  .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }
+  .map-box { position: relative; }
+  #map { height: clamp(320px, 55vh, 480px); border-radius: 14px; border: 1px solid var(--gray-200); background: #dde3ea; z-index: 1; }
+  .map-note { position: absolute; left: 12px; right: 12px; bottom: 12px; z-index: 500; background: rgba(255,255,255,.95); border-radius: 10px; padding: 10px 14px; font-size: 14px; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  .map-note[hidden] { display: none; }
+  .leaflet-popup-content { font-family: 'DM Sans', sans-serif; font-size: 13px; line-height: 1.45; }
+  .leaflet-popup-content h3 { font-family: 'Playfair Display', serif; font-size: 16px; margin-bottom: 4px; }
+
+  .pill { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--white); border-radius: 99px; padding: 3px 10px; white-space: nowrap; }
+  .pending { margin-top: 18px; background: var(--white); border: 1px solid var(--gray-200); border-radius: 14px; padding: 16px 18px; }
+  .pending h3 { font-size: 15px; margin-bottom: 8px; }
+  .pending ul { list-style: none; display: grid; gap: 10px; }
+  .pending li { display: grid; gap: 2px; }
+  .pending li a { font-weight: 600; }
+  .pending .meta { font-size: 13px; color: var(--gray-600); }
+
+  .updates { list-style: none; display: grid; gap: 12px; }
+  .updates a { display: block; background: var(--white); border: 1px solid var(--gray-200); border-left: 6px solid var(--pink); border-radius: 12px; padding: 16px 18px; text-decoration: none; }
+  .updates a:hover { border-left-color: var(--teal); }
+  .updates .u-date { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--teal-dark); }
+  .updates .u-title { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; }
+  .updates .u-sum { font-size: 14px; color: var(--gray-600); }
+
+  .disclaimer { margin: 32px 0 8px; font-size: 13px; color: var(--gray-600); background: var(--white); border-radius: 12px; padding: 14px 16px; border: 1px dashed #c9ced6; }
+  .contact { margin: 18px 0 40px; font-size: 14px; }
+  .contact .broker-line { font-size: 13px; color: var(--gray-600); margin-top: 4px; }
+
+  footer { background: var(--off-black); padding: 36px clamp(16px, 5vw, 72px); }
+  .footer-inner { max-width: 1040px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  .footer-brand { font-family: 'Playfair Display', serif; font-size: 17px; color: var(--white); }
+  .footer-brand span { color: var(--pink); }
+  .footer-tagline { font-size: 12px; color: rgba(255,255,255,.35); margin-top: 3px; }
+  .footer-links { display: flex; gap: 22px; list-style: none; flex-wrap: wrap; }
+  .footer-links a { font-size: 12px; color: rgba(255,255,255,.4); text-decoration: none; }
+  .footer-links a:hover { color: var(--white); }
+  @media (max-width: 760px) {
+    .nav-links li:not(:last-child) { display: none; }
+    .nav-logo { font-size: 15px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">Land O' <span>Lakes</span> Local</a>
+  <ul class="nav-links">
+    <li><a href="/directory/">Directory</a></li>
+    <li><a href="/schools/">Schools</a></li>
+    <li><a href="/guides/">Guides</a></li>
+    <li><a href="https://jennrosehomes.com" target="_blank" rel="noopener" class="nav-cta">Jennifer Rose, Realtor</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Land O' Lakes Local &middot; Pasco Growth</div>
+    <h1>What's being built around <em>Land O' Lakes</em></h1>
+    <p>New neighborhoods, shopping centers, road widenings and the county votes behind them, in plain English. Every week I go through the county's agendas, permits and local news so you don't have to, and flag what it means for traffic, schools and the shops down the street.</p>
+    <div class="byline">By Jenn Rose, your Land O' Lakes neighbor</div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section aria-labelledby="map-h">
+    <h2 id="map-h">The project map</h2>
+    <div class="filters" id="filters" role="group" aria-label="Filter by status"></div>
+    <div class="map-box">
+      <div id="map" role="region" aria-label="Map of tracked Pasco County development projects"></div>
+      <div class="map-note" id="map-note" hidden></div>
+    </div>
+    <div class="pending" id="pending" hidden>
+      <h3>Tracked, but not on the map</h3>
+      <ul id="pending-list"></ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="updates-h">
+    <h2 id="updates-h">Weekly updates</h2>
+    <ul class="updates">
+      <li>
+        <a href="/pasco-growth/2026-12-16/">
+          <div class="u-date">December 16, 2026</div>
+          <div class="u-title">Pasco Growth Update: December 16</div>
+          <div class="u-sum">The Old Pasco Road widening deal gets pushed to January, the Pasco 2050 growth plan goes to public hearing, and commission meetings stay at 10 a.m.</div>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <p class="disclaimer">Information on this page comes from public Pasco County records (meeting agendas, minutes, video and permit records) and local news reports, and links to each source. Plans and hearing dates change often, so check the source before you rely on anything here. This is not official county information. Map pins show approximate locations, and projects we can't place reliably are listed as "location pending" instead of pinned.</p>
+
+  <div class="contact">
+    <p>Know about a project near you that we should be watching? <a href="mailto:jenn@jennrosehomes.com?subject=Pasco%20Growth%20tip">Send me a note</a>.</p>
+    <p class="broker-line">Jennifer Rose, Realtor&reg; &middot; Real Broker, LLC &middot; Licensed in FL &amp; CO</p>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Land O' <span>Lakes</span> Local</div>
+      <div class="footer-tagline">Built by neighbors, for neighbors.</div>
+    </div>
+    <ul class="footer-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/directory/">Business Directory</a></li>
+      <li><a href="/schools/">Schools</a></li>
+      <li><a href="/guides/">Guides</a></li>
+      <li><a href="/pasco-growth/">Pasco Growth</a></li>
+    </ul>
+  </div>
+  <div style="margin-top:22px;text-align:center;font-size:.72rem;color:rgba(255,255,255,.42);line-height:1.5;">Jennifer Rose, Realtor&reg; &middot; Real Broker, LLC &middot; Licensed in FL &amp; CO</div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+(function () {
+  var STATUSES = [
+    ['Proposed', '#8a8f98'], ['Under review', '#23354e'], ['Scheduled for hearing', '#2a7a75'],
+    ['Approved', '#2e7d32'], ['Denied', '#b3261e'], ['Continued', '#b5651d'], ['Under construction', '#6a4c93']
+  ];
+  var COLOR = {}; STATUSES.forEach(function (s) { COLOR[s[0]] = s[1]; });
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function fmtDate(d) { if (!d) return ''; var p = d.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); }
+  function pill(st) { return '<span class="pill" style="background:' + (COLOR[st] || '#555') + '">' + esc(st) + '</span>'; }
+
+  var map = L.map('map', { scrollWheelZoom: false }).setView([28.2, -82.46], 11);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(map);
+
+  var active = {}; STATUSES.forEach(function (s) { active[s[0]] = true; });
+  var markers = [];
+  var note = document.getElementById('map-note');
+
+  function render() {
+    var shown = [];
+    markers.forEach(function (m) {
+      if (active[m.status]) { m.layer.addTo(map); shown.push(m.layer); } else { map.removeLayer(m.layer); }
+    });
+    if (!markers.length) { note.textContent = 'No projects pinned yet. This week’s items are countywide or still waiting on a reliable location; see the list below the map.'; note.hidden = false; }
+    else if (!shown.length) { note.textContent = 'No pinned projects match this filter.'; note.hidden = false; }
+    else { note.hidden = true; }
+  }
+
+  function buildFilters(counts) {
+    var box = document.getElementById('filters');
+    STATUSES.forEach(function (s) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.setAttribute('aria-pressed', 'true');
+      b.innerHTML = '<span class="dot" style="background:' + s[1] + '"></span>' + esc(s[0]) + ' (' + (counts[s[0]] || 0) + ')';
+      b.addEventListener('click', function () {
+        active[s[0]] = !active[s[0]];
+        b.setAttribute('aria-pressed', active[s[0]] ? 'true' : 'false');
+        render();
+      });
+      box.appendChild(b);
+    });
+  }
+
+  fetch('/data/pasco-growth.geojson', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (data) {
+    var counts = {}, pending = [], bounds = [];
+    (data.features || []).forEach(function (f) {
+      var p = f.properties || {};
+      counts[p.status] = (counts[p.status] || 0) + 1;
+      if (!f.geometry || f.geometry.type !== 'Point') { pending.push(p); return; }
+      var ll = [f.geometry.coordinates[1], f.geometry.coordinates[0]];
+      var popup = '<h3>' + esc(p.name) + '</h3>' + pill(p.status) +
+        '<p style="margin-top:6px">' + esc(p.summary) + '</p>' +
+        '<p style="color:#555">' + esc(p.address) + ' &middot; Updated ' + esc(fmtDate(p.lastUpdated)) + '</p>' +
+        '<p><a href="' + esc(p.sourceUrl) + '" target="_blank" rel="noopener">Source</a>' +
+        (p.postUrl ? ' &middot; <a href="' + esc(p.postUrl) + '">Our write-up</a>' : '') + '</p>';
+      var layer = L.circleMarker(ll, { radius: 9, color: '#fff', weight: 2, fillColor: COLOR[p.status] || '#555', fillOpacity: .95 }).bindPopup(popup);
+      markers.push({ status: p.status, layer: layer }); bounds.push(ll);
+    });
+    buildFilters(counts);
+    if (bounds.length) map.fitBounds(bounds, { padding: [30, 30], maxZoom: 14 });
+    render();
+    if (pending.length) {
+      var ul = document.getElementById('pending-list');
+      pending.forEach(function (p) {
+        var li = document.createElement('li');
+        li.innerHTML = '<div>' + pill(p.status) + ' <a href="' + esc(p.postUrl || p.sourceUrl) + '">' + esc(p.name) + '</a></div>' +
+          '<div class="meta">' + esc(p.countywide ? 'Countywide' : (p.address + ' (location pending)')) + ' &middot; Updated ' + esc(fmtDate(p.lastUpdated)) + '</div>';
+        ul.appendChild(li);
+      });
+      document.getElementById('pending').hidden = false;
+    }
+  }).catch(function () {
+    note.textContent = 'The project map couldn’t load right now. Please try again later.'; note.hidden = false;
+  });
+})();
+</script>
+</body>
+</html>

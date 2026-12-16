@@ -1,0 +1,42 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "PDE27-0036",
+        "name": "Old Pasco Road widening agreement (Meritage Homes)",
+        "type": "Road project / development agreement",
+        "status": "Continued",
+        "summary": "Proposed deal for Meritage Homes of Florida to design, permit and build a two-to-four-lane widening of Old Pasco Road, with the county reimbursing eligible costs. Continued on Dec. 8 to the Jan. 19, 2027 commission meeting.",
+        "address": "Old Pasco Rd, from the Coyote Way / Sedgeway Blvd area to just north of Old Mill Rd, Wesley Chapel",
+        "zip": "",
+        "locationPending": true,
+        "firstReported": "2026-12-16",
+        "lastUpdated": "2026-12-16",
+        "sourceUrl": "https://pascocounty.online/meetings/401",
+        "postUrl": "/pasco-growth/2026-12-16/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "PASCO-2050",
+        "name": "Pasco 2050 Comprehensive Plan",
+        "type": "Comprehensive plan update (countywide)",
+        "status": "Scheduled for hearing",
+        "summary": "The county's long-range growth plan rewrite. Local Planning Agency public hearing set for Thu., Dec. 17, 2026 at 10 a.m. in New Port Richey.",
+        "address": "Countywide",
+        "zip": "",
+        "locationPending": false,
+        "countywide": true,
+        "firstReported": "2026-12-16",
+        "lastUpdated": "2026-12-16",
+        "sourceUrl": "https://pascocofl.portal.civicclerk.com/?category_id=27",
+        "postUrl": "/pasco-growth/2026-12-16/"
+      }
+    }
+  ]
+}
