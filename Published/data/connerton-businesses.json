@@ -2000,5 +2000,57 @@
     },
     "featured": false,
     "approved": true
+  },
+  {
+    "businessName": "Fixify Home Improvement",
+    "category": "Home Services & Trades (Ie: HVAC, Plumbing, Handyman, Electrician, Etc.)",
+    "description": "Fixify Home Improvement is an owner-operated handyman business in Land O’ Lakes offering drywall repairs, interior painting, trim work, accent walls, TV mounting, furniture assembly and garage shelving. Call or message Jesse for a free estimate.",
+    "ownerName": "Jesse Silva",
+    "address": "",
+    "phone": "3214384732",
+    "email": "fixify.fl@gmail.com",
+    "website": "https://www.fixifyhomeimprovement.com",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "",
+    "serviceArea": "Land O’ Lakes, Lutz, Wesley Chapel, Trinity, Carrollwood, Brooksville and Spring Hill",
+    "timestamp": "2026-12-12T22:23:26.943Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": true,
+      "firstResponder": true,
+      "connertonResident": false
+    },
+    "featured": false,
+    "approved": true
+  },
+  {
+    "businessName": "Dryer Vent Cleaning Spring Hill",
+    "category": "Home Services & Trades (Ie: HVAC, Plumbing, Handyman, Electrician, Etc.)",
+    "description": "Family run dryer vent cleaning, repair and rerouting, plus air duct cleaning, for homes in Land O' Lakes, Connerton and the rest of Pasco. Upfront pricing, photos before and after, licensed and insured.",
+    "ownerName": "David Lasker",
+    "address": "",
+    "phone": "(352) 340-3532",
+    "email": "info@dryerventcleaningspringhill.com",
+    "website": "https://dryerventcleaningspringhill.com/dryer-vent-cleaning-land-o-lakes-fl/",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "",
+    "serviceArea": "Land O' Lakes, Connerton, Wesley Chapel, Lutz, and all of Pasco, Hernando and Citrus counties",
+    "timestamp": "2026-12-14T13:59:04.338Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": false,
+      "firstResponder": false,
+      "connertonResident": false
+    },
+    "featured": false,
+    "approved": true
   }
 ]
