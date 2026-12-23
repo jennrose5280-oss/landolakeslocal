@@ -14,9 +14,9 @@
         "zip": "",
         "locationPending": true,
         "firstReported": "2026-12-16",
-        "lastUpdated": "2026-12-16",
+        "lastUpdated": "2026-12-23",
         "sourceUrl": "https://pascocounty.online/meetings/401",
-        "postUrl": "/pasco-growth/2026-12-16/"
+        "postUrl": "/pasco-growth/2026-12-23/"
       }
     },
     {
@@ -27,15 +27,51 @@
         "name": "Pasco 2050 Comprehensive Plan",
         "type": "Comprehensive plan update (countywide)",
         "status": "Scheduled for hearing",
-        "summary": "The county's long-range growth plan rewrite. Local Planning Agency public hearing set for Thu., Dec. 17, 2026 at 10 a.m. in New Port Richey.",
+        "summary": "The county's long-range growth plan rewrite. On Dec. 17 the Planning Commission recommended that county commissioners approve it (per a meeting summary). County Commission transmittal hearing expected Jan. 5, 2027; adoption hearing anticipated April 6, 2027.",
         "address": "Countywide",
         "zip": "",
         "locationPending": false,
         "countywide": true,
         "firstReported": "2026-12-16",
-        "lastUpdated": "2026-12-16",
-        "sourceUrl": "https://pascocofl.portal.civicclerk.com/?category_id=27",
-        "postUrl": "/pasco-growth/2026-12-16/"
+        "lastUpdated": "2026-12-23",
+        "sourceUrl": "https://app.govly.com/public/meetings/148952",
+        "postUrl": "/pasco-growth/2026-12-23/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "MOSBY-PRESERVE",
+        "name": "Mosby at the Preserve apartments (Middleburg)",
+        "type": "Apartments (multifamily)",
+        "status": "Proposed",
+        "summary": "Middleburg bought a 10.2-acre site from Publix and The Sembler Co. near SR 54 and the Suncoast Parkway and plans a 266-unit, four-story apartment community. The developer expects to start construction in early 2027.",
+        "address": "2154 Reedwater Place, Odessa, FL 33556",
+        "zip": "33556",
+        "locationPending": true,
+        "firstReported": "2026-12-23",
+        "lastUpdated": "2026-12-23",
+        "sourceUrl": "https://www.morningstar.com/news/business-wire/20261216711684/middleburg-closes-on-tampa-bay-development-site-advancing-266-unit-mosby-at-the-preserve",
+        "postUrl": "/pasco-growth/2026-12-23/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "SR52-US41-MPUD",
+        "name": "SR 52 & US 41 rezoning, 37.53 acres (C-2 to MPUD)",
+        "type": "Rezoning",
+        "status": "Under review",
+        "summary": "Request to rezone 37.53 acres on the north side of SR 52 and east side of US 41 from C-2 (general commercial) to MPUD. Listed as approved unanimously at the Dec. 10 Planning Commission meeting (a recommendation); County Commission date not yet found.",
+        "address": "North side of SR 52, east side of US 41, Land O' Lakes area",
+        "zip": "",
+        "locationPending": true,
+        "firstReported": "2026-12-23",
+        "lastUpdated": "2026-12-23",
+        "sourceUrl": "https://www.zonewire.co/pasco-county/rezoning",
+        "postUrl": "/pasco-growth/2026-12-23/"
       }
     }
   ]
