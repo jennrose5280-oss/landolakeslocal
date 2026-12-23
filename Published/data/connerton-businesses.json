@@ -2078,5 +2078,31 @@
     },
     "featured": false,
     "approved": true
+  },
+  {
+    "businessName": "Internal Medicine MD Trinity",
+    "category": "Other/ Not Listed (Please Provide Details In Next Question)",
+    "description": "Category: Medical / Primary Care / Internal Medicine. Internal Medicine MD Trinity is an adult primary care and internal medicine office at 3633 Little Rd, Ste. 103, Trinity, FL 34655, serving Trinity, Land O' Lakes, Odessa, New Port Richey, and Holiday. Dr. John Hanna, MD, and Amanda Durrett, APRN, FNP-BC, care for patients 18 and older, including preventive visits, Medicare wellness visits, and chronic condition care. Call (727) 997-1635. Hours: Mon–Thu 8:00 AM–5:00 PM (closed 12–1 PM), Fri 8:00 AM–12:00 PM.",
+    "ownerName": "Dr. John Hanna",
+    "address": "",
+    "phone": "(727) 997-1635",
+    "email": "marketing@internalmedicinehealth.com",
+    "website": "https://internalmedicinehealth.com/locations/trinity/",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "",
+    "serviceArea": "Trinity, Land O' Lakes, Odessa, New Port Richey, Holiday",
+    "timestamp": "2026-12-22T01:47:41.022Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": false,
+      "firstResponder": false,
+      "connertonResident": false
+    },
+    "featured": false,
+    "approved": true
   }
 ]
