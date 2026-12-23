@@ -2104,5 +2104,31 @@
     },
     "featured": false,
     "approved": true
+  },
+  {
+    "businessName": "Degree Wellness Lutz",
+    "category": "Health & Wellness (Fitness Trainers, Counselors/ Therapists, Nutrition Coaches, Massage Therapists, Etc)",
+    "description": "Degree Wellness Lutz is an IV therapy and recovery studio in Lutz, serving Land O' Lakes, Odessa and Wesley Chapel. We offer IV drips, vitamin and NAD+ shots, cryotherapy, infrared sauna, compression and red light therapy, with memberships and a first-time IV special. Call or text (813) 285-5779.",
+    "ownerName": "Nick Fernandez",
+    "address": "",
+    "phone": "(813) 285-5779",
+    "email": "lutzmanager@degreewellness.com",
+    "website": "https://degreewellness.com/locations/lutz-fl/",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "",
+    "serviceArea": "Lutz, Land O' Lakes, Odessa, Wesley Chapel",
+    "timestamp": "2026-12-23T19:54:01.942Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": false,
+      "firstResponder": false,
+      "connertonResident": false
+    },
+    "featured": false,
+    "approved": true
   }
 ]
