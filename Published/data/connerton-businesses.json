@@ -2052,5 +2052,31 @@
     },
     "featured": false,
     "approved": true
+  },
+  {
+    "businessName": "Home Insurance Florida",
+    "category": "Professional Services (Insurance Agents, Financial Planners, Attorneys, Tax Professionals, Etc)",
+    "description": "Jose Friman is a Florida-licensed independent insurance agent based in Wellington. Homeowners and renters in Land O’ Lakes and across Florida can request quotes by phone or online; there is no walk-in office.",
+    "ownerName": "Jose Friman",
+    "address": "",
+    "phone": "888-312-2592",
+    "email": "help@homeinsuranceflorida.com",
+    "website": "https://homeinsuranceflorida.com/",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "",
+    "serviceArea": "Statewide Florida, including Land O’ Lakes and Connerton, by phone and online. Based in Wellington, FL.",
+    "timestamp": "2026-12-20T15:18:19.157Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": false,
+      "firstResponder": false,
+      "connertonResident": false
+    },
+    "featured": false,
+    "approved": true
   }
 ]
