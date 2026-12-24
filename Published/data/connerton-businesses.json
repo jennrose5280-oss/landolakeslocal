@@ -2130,5 +2130,31 @@
     },
     "featured": false,
     "approved": true
+  },
+  {
+    "businessName": "Perenich Law Injury Attorneys",
+    "category": "Professional Services (Insurance Agents, Financial Planners, Attorneys, Tax Professionals, Etc)",
+    "description": "Family-run personal injury law firm helping people in Pasco and Pinellas counties after car, motorcycle, truck and boating accidents, slip and falls, dog bites and wrongful death. Free consultations, and no fee unless the case is won.",
+    "ownerName": "Michael Perenich",
+    "address": "",
+    "phone": "(727) 669-2828",
+    "email": "perenichmichael@gmail.com",
+    "website": "https://perenichlaw.com/",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "@perenichlawinjuryattorneys",
+    "serviceArea": "All of Florida, mainly Pasco and Pinellas counties",
+    "timestamp": "2026-12-24T14:43:51.871Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": false,
+      "firstResponder": false,
+      "connertonResident": false
+    },
+    "featured": false,
+    "approved": true
   }
 ]
