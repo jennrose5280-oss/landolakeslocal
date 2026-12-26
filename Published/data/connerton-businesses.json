@@ -2208,5 +2208,31 @@
     },
     "featured": false,
     "approved": true
+  },
+  {
+    "businessName": "Cyberneza LLC",
+    "category": "Professional Services (Insurance Agents, Financial Planners, Attorneys, Tax Professionals, Etc)",
+    "description": "Cyberneza is an SBA-certified veteran-owned cybersecurity and compliance firm based in Orlando and serving Tampa Bay and Central Florida. Cyberneza leads CMMC and NIST 800-171 readiness, vCISO services, and compliance automation.",
+    "ownerName": "Larry Downard",
+    "address": "",
+    "phone": "(407) 329-4435",
+    "email": "larry@cyberneza.com",
+    "website": "https://cyberneza.com",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "@cyberneza",
+    "serviceArea": "Land O' Lakes, Lutz, Odessa, Wesley Chapel, and Tampa Bay",
+    "timestamp": "2026-12-26T04:05:53.281Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": true
+    },
+    "discounts": {
+      "militaryVeteran": false,
+      "firstResponder": false,
+      "connertonResident": false
+    },
+    "featured": false,
+    "approved": true
   }
 ]
