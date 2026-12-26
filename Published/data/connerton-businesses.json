@@ -2156,5 +2156,57 @@
     },
     "featured": false,
     "approved": true
+  },
+  {
+    "businessName": "Surf & Turf Pressure Washing & Lawn Care",
+    "category": "Home Services & Trades (Ie: HVAC, Plumbing, Handyman, Electrician, Etc.)",
+    "description": "Restore. Protect. Impress. Surf & Turf is Tampa Bay's exterior restoration team. With 150+ five-star Google reviews, we handle pressure washing, paver sealing, soft washing, roof and house washing, pool cages, and exterior window cleaning.",
+    "ownerName": "Mike Leonard",
+    "address": "",
+    "phone": "(727) 496-3111",
+    "email": "info@surfnturfservices.com",
+    "website": "https://surfnturfservices.com/",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "",
+    "serviceArea": "Land O' Lakes, Lutz, Wesley Chapel, Odessa, Trinity, Carrollwood, New Tampa",
+    "timestamp": "2026-12-25T11:05:08.105Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": false,
+      "firstResponder": false,
+      "connertonResident": false
+    },
+    "featured": false,
+    "approved": true
+  },
+  {
+    "businessName": "MedServ",
+    "category": "Other/ Not Listed (Please Provide Details In Next Question)",
+    "description": "Medical office maintenance and equipment repair. We maintain outpatient practices in Tampa Bay and West Central Florida, service exam chairs, exam tables and tabletop autoclaves, and coordinate licensed contractors for HVAC, plumbing and electrical work.",
+    "ownerName": "Brian Lowery",
+    "address": "",
+    "phone": "(813) 775-2277",
+    "email": "info@mymedserv.com",
+    "website": "https://mymedserv.com/",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "@mymedserv",
+    "serviceArea": "Tampa Bay and West Central Florida",
+    "timestamp": "2026-12-25T21:45:10.340Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": false,
+      "firstResponder": false,
+      "connertonResident": false
+    },
+    "featured": false,
+    "approved": true
   }
 ]
