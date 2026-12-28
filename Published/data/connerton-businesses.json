@@ -2234,5 +2234,31 @@
     },
     "featured": false,
     "approved": true
+  },
+  {
+    "businessName": "Dryer Vent Clean Experts",
+    "category": "Home Services & Trades (Ie: HVAC, Plumbing, Handyman, Electrician, Etc.)",
+    "description": "Family-run dryer vent cleaning, repair and rerouting, plus air duct cleaning, for homes in Land O' Lakes, Wesley Chapel and the rest of Pasco. Serving the Tampa Bay area since 2012.",
+    "ownerName": "David Lasker",
+    "address": "",
+    "phone": "(727) 454-0061",
+    "email": "info@dryerventcleaningspringhill.com",
+    "website": "https://dryerventcleanexperts.com/dryer-vent-cleaning-wesley-chapel-fl",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "",
+    "serviceArea": "Land O' Lakes, Connerton, Wesley Chapel, Lutz and the rest of Pasco and the Tampa Bay area",
+    "timestamp": "2026-12-27T22:36:23.908Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": false,
+      "firstResponder": false,
+      "connertonResident": true
+    },
+    "featured": false,
+    "approved": true
   }
 ]
