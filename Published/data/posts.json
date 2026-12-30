@@ -1,0 +1,48 @@
+{
+  "_howTo": "One entry per article, any order (the script sorts newest first). After adding or changing an entry, run: python3 scripts/build_site_indexes.py  — it rebuilds /news/, the homepage 'Latest' block and sitemap.xml. section must be one of the keys in 'sections'.",
+  "sections": {
+    "pasco-growth": { "label": "Pasco Growth", "url": "/pasco-growth/" },
+    "events": { "label": "Weekend Events", "url": "/news/#events" },
+    "new-coming-soon": { "label": "New & Coming Soon", "url": "/news/#new-coming-soon" },
+    "neighborhoods": { "label": "Neighborhood Guides", "url": "/news/#neighborhoods" },
+    "spotlights": { "label": "Local Spotlights", "url": "/news/#spotlights" },
+    "guides": { "label": "Seasonal Guides", "url": "/guides/" }
+  },
+  "posts": [
+    {
+      "url": "/pasco-growth/2026-12-23/",
+      "title": "Pasco Growth Update: December 23",
+      "date": "2026-12-23",
+      "section": "pasco-growth",
+      "summary": "266 apartments planned near SR 54 and the Suncoast Parkway, the Pasco 2050 plan heads to county commissioners Jan. 5, and a 37-acre rezoning at SR 52 and US 41."
+    },
+    {
+      "url": "/pasco-growth/2026-12-16/",
+      "title": "Pasco Growth Update: December 16",
+      "date": "2026-12-16",
+      "section": "pasco-growth",
+      "summary": "The Old Pasco Road widening deal gets pushed to January, the Pasco 2050 growth plan goes to public hearing, and commission meetings stay at 10 a.m."
+    },
+    {
+      "url": "/holiday-lights/",
+      "title": "Land O' Lakes Holiday Lights Map 2026",
+      "date": "2026-11-16",
+      "section": "guides",
+      "summary": "A neighbor-built map of the best holiday light displays around Land O' Lakes, with voting for favorites."
+    },
+    {
+      "url": "/guides/thanksgiving-2026/",
+      "title": "Thanksgiving 2026 in Land O' Lakes, Pasco & Tampa Bay",
+      "date": "2026-11-12",
+      "section": "guides",
+      "summary": "Turkey trots, Thanksgiving dinners out, and holiday weekend happenings around Land O' Lakes and Tampa Bay."
+    },
+    {
+      "url": "/guides/holiday-events-2026/",
+      "title": "2026 Holiday Events in Pasco County & Tampa Bay",
+      "date": "2026-11-07",
+      "section": "guides",
+      "summary": "Christmas parades, lighted boat parades, light shows and farm Christmas events near Land O' Lakes for the 2026 season."
+    }
+  ]
+}
