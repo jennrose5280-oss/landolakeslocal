@@ -23,3 +23,9 @@ If unsure whether something counts as advertising, include the brokerage line an
 - Brand: navy / pink / teal / black palette; Playfair Display + DM Sans.
 - She is presented as a "Land O' Lakes neighbor."
 - Holiday Lights Map: see `apps-script/README-holiday-lights-map.md`.
+
+## News index, homepage "Latest" and sitemap (generated)
+
+- Every article (weekly posts, guides, neighborhood pages, spotlights) gets an entry in `Published/data/posts.json` (url, title, date, section, summary).
+- After adding or changing an entry, or adding any new page, run `python3 scripts/build_site_indexes.py`. It rebuilds `Published/news/index.html`, the cards between the `LATEST` markers on the homepage, and `Published/sitemap.xml`. Don't hand-edit those generated parts.
+- New pages get the standard nav (News, Pasco Growth, Directory, Guides, Schools, Realtor button), a canonical URL, Open Graph tags and schema.org JSON-LD.

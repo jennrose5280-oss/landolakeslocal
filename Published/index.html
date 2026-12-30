@@ -3,8 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Land O' Lakes Local — Your Community Resource</title>
-<meta name="description" content="Land O' Lakes Local is your neighborhood resource for community business directories, local guides, and market updates — curated by a Land O' Lakes neighbor.">
+<title>Land O' Lakes Local: News, Events, Development &amp; Local Businesses | Land O' Lakes, FL</title>
+<meta name="description" content="Your free local guide to Land O' Lakes, FL: weekly Pasco County development updates, things to do, new businesses, neighborhood and school info, and a directory of local businesses. From your Land O' Lakes neighbor.">
+<link rel="canonical" href="https://landolakeslocal.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Land O' Lakes Local: your neighbors, your news, your businesses">
+<meta property="og:description" content="Weekly Pasco development updates, things to do, new businesses and a local business directory for Land O' Lakes, FL.">
+<meta property="og:url" content="https://landolakeslocal.com/">
+<meta property="og:site_name" content="Land O' Lakes Local">
+<meta property="og:image" content="https://landolakeslocal.com/photos/field-sunset.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", "@id": "https://landolakeslocal.com/#website", "name": "Land O' Lakes Local", "url": "https://landolakeslocal.com/", "description": "Local news, development updates, events, guides and a business directory for Land O' Lakes, FL.", "publisher": { "@id": "https://landolakeslocal.com/#org" }, "inLanguage": "en-US" },
+    { "@type": "Organization", "@id": "https://landolakeslocal.com/#org", "name": "Land O' Lakes Local", "url": "https://landolakeslocal.com/", "areaServed": [ { "@type": "Place", "name": "Land O' Lakes, Florida" }, { "@type": "Place", "name": "Pasco County, Florida" } ], "founder": { "@type": "Person", "name": "Jennifer Rose", "jobTitle": "Realtor" } }
+  ]
+}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -83,6 +100,14 @@
   .section-label::before { content: ''; display: inline-block; width: 24px; height: 1px; background: var(--teal); }
   .section-title { font-family: 'Playfair Display', serif; font-size: clamp(28px, 4vw, 42px); font-weight: 700; color: var(--black); line-height: 1.15; margin-bottom: 16px; letter-spacing: -0.02em; }
   .section-sub { font-size: 15px; color: var(--gray-600); line-height: 1.75; max-width: 560px; margin-bottom: 48px; }
+  .latest { padding-bottom: 0; }
+  .latest-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .post-card { display: block; background: var(--white); border: 1px solid var(--gray-200); border-left: 6px solid var(--pink); border-radius: 14px; padding: 18px 20px; text-decoration: none; color: inherit; transition: box-shadow 0.2s, border-color 0.2s; }
+  .post-card:hover { border-left-color: var(--teal); box-shadow: 0 12px 32px rgba(0,0,0,0.08); }
+  .post-kicker { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal-dark); }
+  .post-title { display: block; font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; line-height: 1.25; margin-top: 6px; color: var(--black); }
+  .post-sum { display: block; font-size: 13px; color: var(--gray-600); line-height: 1.6; margin-top: 6px; }
+  .latest-all { display: inline-block; margin-top: 18px; font-size: 14px; font-weight: 700; color: var(--teal-dark); text-decoration: none; }
   .areas-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
   .area-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: 16px; overflow: hidden; text-decoration: none; transition: box-shadow 0.2s, transform 0.15s; display: block; }
   .area-card:hover { box-shadow: 0 16px 48px rgba(0,0,0,0.1); transform: translateY(-3px); }
@@ -166,7 +191,8 @@
     .photo-main { height: 260px; }
     .photo-sm { height: 125px; flex: 1 1 0; }
     .photo-stack { height: auto; }
-    .nav-links li:not(:last-child) { display: none; }
+    .nav-links li:not(:first-child):not(:last-child) { display: none; }
+    .nav-links { gap: 14px; }
     .nav-logo { font-size: 15px; }
     .stats-bar-inner { flex-wrap: wrap; }
     .stat { border-right: none; border-bottom: 1px solid var(--gray-200); flex: 0 0 50%; }
@@ -179,11 +205,11 @@
 <nav>
   <a href="/" class="nav-logo">Land O' <span>Lakes</span> Local</a>
   <ul class="nav-links">
+    <li><a href="/news/">News</a></li>
+    <li><a href="/pasco-growth/">Pasco Growth</a></li>
     <li><a href="/directory/">Directory</a></li>
-    <li><a href="/schools/">Schools</a></li>
     <li><a href="/guides/">Guides</a></li>
-    <li><a href="#neighborhoods">Neighborhoods</a></li>
-    <li><a href="#list">List Free</a></li>
+    <li><a href="/schools/">Schools</a></li>
     <li><a href="https://jenniferrose.co" target="_blank" class="nav-cta">Jennifer Rose, Realtor</a></li>
   </ul>
 </nav>
@@ -193,10 +219,10 @@
   <div class="hero-inner">
     <div class="hero-eyebrow">Land O' Lakes, Florida</div>
     <h1 class="hero-title">Your neighbors.<br><em>Your businesses.</em></h1>
-    <p class="hero-sub">Your free local guide to Land O' Lakes — the businesses, events, schools and neighborhoods that make it home. Where locals support locals, and your neighbor's business is just one click away.</p>
+    <p class="hero-sub">Your free local guide to Land O' Lakes: what's happening this week, what's being built down the road, and the neighbors, businesses, schools and neighborhoods that make it home.</p>
     <div class="hero-actions">
       <a href="/directory/" class="btn-primary">Browse the Business Directory →</a>
-      <a href="#explore" class="btn-ghost">Explore Land O' Lakes</a>
+      <a href="/news/" class="btn-ghost">Read the latest local news</a>
     </div>
   </div>
 </section>
@@ -243,6 +269,23 @@
   </div>
 </div>
 
+<!-- LATEST NEWS (cards are generated by scripts/build_site_indexes.py from Published/data/posts.json) -->
+<section class="neighborhoods latest" id="latest">
+  <div class="neighborhoods-inner">
+    <div class="section-label">What's new</div>
+    <h2 class="section-title">The latest around Land O' Lakes</h2>
+    <p class="section-sub">Weekly updates on what's being built, what's opening and what's happening nearby, in plain English.</p>
+    <div class="latest-grid">
+<!-- LATEST:START -->
+<a class="post-card" href="/pasco-growth/2026-12-23/" data-section="pasco-growth"><span class="post-kicker">Pasco Growth &middot; December 23, 2026</span><span class="post-title">Pasco Growth Update: December 23</span><span class="post-sum">266 apartments planned near SR 54 and the Suncoast Parkway, the Pasco 2050 plan heads to county commissioners Jan. 5, and a 37-acre rezoning at SR 52 and US 41.</span></a>
+<a class="post-card" href="/pasco-growth/2026-12-16/" data-section="pasco-growth"><span class="post-kicker">Pasco Growth &middot; December 16, 2026</span><span class="post-title">Pasco Growth Update: December 16</span><span class="post-sum">The Old Pasco Road widening deal gets pushed to January, the Pasco 2050 growth plan goes to public hearing, and commission meetings stay at 10 a.m.</span></a>
+<a class="post-card" href="/holiday-lights/" data-section="guides"><span class="post-kicker">Seasonal Guides &middot; November 16, 2026</span><span class="post-title">Land O&#x27; Lakes Holiday Lights Map 2026</span><span class="post-sum">A neighbor-built map of the best holiday light displays around Land O&#x27; Lakes, with voting for favorites.</span></a>
+<!-- LATEST:END -->
+    </div>
+    <a class="latest-all" href="/news/">See all news &amp; guides &rarr;</a>
+  </div>
+</section>
+
 <!-- EXPLORE LAND O' LAKES -->
 <section class="neighborhoods" id="explore">
   <div class="neighborhoods-inner">
@@ -259,6 +302,20 @@
           <div class="area-card-name">Local Business Directory</div>
           <div class="area-card-desc">Businesses serving Land O' Lakes, Lutz, Odessa, Wesley Chapel and nearby Pasco communities — home services, food, pet care, health, and more.</div>
           <div class="area-card-meta">Browse the directory →</div>
+        </div>
+      </a>
+      <a href="/pasco-growth/" class="area-card">
+        <div class="area-card-img-placeholder" style="background:var(--teal-dark);">
+          <span class="area-card-badge badge-live">Weekly</span>
+          <div style="text-align:center; color:var(--white);">
+            <div style="font-family:'Playfair Display',serif; font-size:22px; font-weight:700;">Pasco Growth</div>
+            <div style="font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:rgba(255,255,255,0.7); margin-top:4px;">Rezonings &middot; Roads &middot; New projects</div>
+          </div>
+        </div>
+        <div class="area-card-body">
+          <div class="area-card-name">What's Being Built</div>
+          <div class="area-card-desc">A weekly, plain-English look at rezonings, new neighborhoods, shopping centers and road projects around Land O' Lakes, with a project map.</div>
+          <div class="area-card-meta">See this week's update →</div>
         </div>
       </a>
       <a href="/guides/" class="area-card">
@@ -316,6 +373,7 @@
         <div class="area-card-body">
           <div class="area-card-name">Your Neighborhood Next</div>
           <div class="area-card-desc">More Land O' Lakes neighborhood pages are on the way. Want yours featured? Let us know.</div>
+          <div style="font-size:11px; color:var(--gray-400); margin-bottom:10px;">Jennifer Rose, Realtor&reg; &middot; Real Broker, LLC</div>
           <div class="area-card-meta">Suggest a neighborhood →</div>
         </div>
       </a>
@@ -344,7 +402,7 @@
     <div>
       <blockquote class="about-quote">"Every home has a story. Every neighbor has something to offer. I built this so we can find each other."</blockquote>
       <div class="about-name">Jennifer Rose</div>
-      <div class="about-title">Land O' Lakes neighbor · Realtor, Real Broker · Licensed in FL &amp; CO</div>
+      <div class="about-title">Jennifer Rose, Realtor&reg; &middot; Real Broker, LLC &middot; Licensed in FL &amp; CO</div>
     </div>
   </div>
 </section>
@@ -426,9 +484,11 @@
   <div class="footer-inner">
     <div>
       <div class="footer-brand">Land O' <span>Lakes</span> Local</div>
-      <div class="footer-tagline">A community directory for Land O' Lakes, FL</div>
+      <div class="footer-tagline">Local news, guides &amp; businesses for Land O' Lakes, FL</div>
     </div>
     <ul class="footer-links">
+      <li><a href="/news/">News</a></li>
+      <li><a href="/pasco-growth/">Pasco Growth</a></li>
       <li><a href="/directory/">Business Directory</a></li>
       <li><a href="/guides/">Local Guides</a></li>
       <li><a href="/connerton/">Connerton</a></li>
@@ -442,7 +502,7 @@
   <!-- Brokerage identity: Real mark stands alone; brokerage name sits in the text below, not captioned onto the logo -->
   <div style="margin-top:26px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;">
     <img src="/Real%20Logo%20Outline%20White.png" alt="Real" style="height:40px;width:auto;display:block;opacity:0.9;">
-    <div style="font-size:.72rem;color:rgba(255,255,255,.42);line-height:1.5;">Real Broker, LLC · Licensed in FL &amp; CO</div>
+    <div style="font-size:.72rem;color:rgba(255,255,255,.42);line-height:1.5;">Jennifer Rose, Realtor&reg; &middot; Real Broker, LLC &middot; Licensed in FL &amp; CO</div>
   </div>
 </footer>
 
