@@ -14,9 +14,9 @@
         "zip": "",
         "locationPending": true,
         "firstReported": "2026-12-16",
-        "lastUpdated": "2026-12-23",
+        "lastUpdated": "2026-12-30",
         "sourceUrl": "https://pascocounty.online/meetings/401",
-        "postUrl": "/pasco-growth/2026-12-23/"
+        "postUrl": "/pasco-growth/2026-12-30/"
       }
     },
     {
@@ -27,20 +27,26 @@
         "name": "Pasco 2050 Comprehensive Plan",
         "type": "Comprehensive plan update (countywide)",
         "status": "Scheduled for hearing",
-        "summary": "The county's long-range growth plan rewrite. On Dec. 17 the Planning Commission recommended that county commissioners approve it (per a meeting summary). County Commission transmittal hearing expected Jan. 5, 2027; adoption hearing anticipated April 6, 2027.",
+        "summary": "The county's long-range growth plan rewrite. On Dec. 17 the Planning Commission recommended that county commissioners approve it (per a meeting summary). County Commission transmittal hearing expected Tuesday, Jan. 5, 2027 (10 a.m. meeting, Dade City); adoption hearing anticipated April 6, 2027.",
         "address": "Countywide",
         "zip": "",
         "locationPending": false,
         "countywide": true,
         "firstReported": "2026-12-16",
-        "lastUpdated": "2026-12-23",
+        "lastUpdated": "2026-12-30",
         "sourceUrl": "https://app.govly.com/public/meetings/148952",
-        "postUrl": "/pasco-growth/2026-12-23/"
+        "postUrl": "/pasco-growth/2026-12-30/"
       }
     },
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.55121206,
+          28.18962003
+        ]
+      },
       "properties": {
         "id": "MOSBY-PRESERVE",
         "name": "Mosby at the Preserve apartments (Middleburg)",
@@ -49,11 +55,12 @@
         "summary": "Middleburg bought a 10.2-acre site from Publix and The Sembler Co. near SR 54 and the Suncoast Parkway and plans a 266-unit, four-story apartment community. The developer expects to start construction in early 2027.",
         "address": "2154 Reedwater Place, Odessa, FL 33556",
         "zip": "33556",
-        "locationPending": true,
+        "locationPending": false,
         "firstReported": "2026-12-23",
-        "lastUpdated": "2026-12-23",
+        "lastUpdated": "2026-12-30",
         "sourceUrl": "https://www.morningstar.com/news/business-wire/20261216711684/middleburg-closes-on-tampa-bay-development-site-advancing-266-unit-mosby-at-the-preserve",
-        "postUrl": "/pasco-growth/2026-12-23/"
+        "postUrl": "/pasco-growth/2026-12-30/",
+        "locationSource": "Pasco County address points layer: exact match 2154 REEDWATER PLACE, ZIP 33556 (parcel 1726250110000000D60)"
       }
     },
     {
@@ -69,9 +76,81 @@
         "zip": "",
         "locationPending": true,
         "firstReported": "2026-12-23",
-        "lastUpdated": "2026-12-23",
+        "lastUpdated": "2026-12-30",
         "sourceUrl": "https://www.zonewire.co/pasco-county/rezoning",
-        "postUrl": "/pasco-growth/2026-12-23/"
+        "postUrl": "/pasco-growth/2026-12-30/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "SR52-SUNCOAST-OVERPASS",
+        "name": "SR 52 pedestrian overpass at the Suncoast Parkway",
+        "type": "Road project (trail overpass)",
+        "status": "Under construction",
+        "summary": "A $9.9 million state project building a bike-and-walk bridge for the Suncoast Trail over SR 52 at the Suncoast Parkway. Under construction since January 2026; the structure has started going up and opening is expected in spring 2027. The street-level crossing stays open, with short pedestrian detours during overhead work.",
+        "address": "SR 52 at the Suncoast Parkway (Suncoast Trail crossing)",
+        "zip": "",
+        "locationPending": true,
+        "firstReported": "2026-12-30",
+        "lastUpdated": "2026-12-30",
+        "sourceUrl": "https://www.tampabaybeacons.com/2026/12/28/pedestrian-overpasses-at-state-road-54-52-in-pasco-go-vertical/",
+        "postUrl": "/pasco-growth/2026-12-30/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "SR54-SUNCOAST-OVERPASS",
+        "name": "SR 54 pedestrian overpass at the Suncoast Parkway",
+        "type": "Road project (trail overpass)",
+        "status": "Under construction",
+        "summary": "A $9 million state project building a bike-and-walk bridge for the Suncoast Trail over SR 54 at the Suncoast Parkway. Under construction since June 2026, with opening expected in summer 2027. The Suncoast Trail trailhead at the end of Touchpoint Drive (north side of SR 54) stays closed until the project is done.",
+        "address": "SR 54 at the Suncoast Parkway (Suncoast Trail crossing)",
+        "zip": "",
+        "locationPending": true,
+        "firstReported": "2026-12-30",
+        "lastUpdated": "2026-12-30",
+        "sourceUrl": "https://www.tampabaybeacons.com/2026/12/28/pedestrian-overpasses-at-state-road-54-52-in-pasco-go-vertical/",
+        "postUrl": "/pasco-growth/2026-12-30/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "RIDGE-ROAD-EXTENSION",
+        "name": "Ridge Road Extension (Sunlake Blvd. to US 41)",
+        "type": "Road project (new road)",
+        "status": "Under construction",
+        "summary": "A 3.75-mile east-west road from North Sunlake Boulevard to Land O' Lakes Boulevard/US 41. It has been delayed twice by railroad bridge work; two of its four lanes are now projected to open by summer 2027.",
+        "address": "Ridge Road corridor, North Sunlake Blvd. to Land O' Lakes Blvd./US 41",
+        "zip": "",
+        "locationPending": true,
+        "firstReported": "2026-12-30",
+        "lastUpdated": "2026-12-30",
+        "sourceUrl": "https://www.tampabaybeacons.com/2026/12/29/land-o-lakes-year-in-review-historic-year-in-land-o-lakes/",
+        "postUrl": "/pasco-growth/2026-12-30/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "ELAMP-CREWS-LAKE-189AC",
+        "name": "189 acres preserved near Crews Lake Wilderness Park",
+        "type": "Conservation land purchase",
+        "status": "Approved",
+        "summary": "County commissioners voted unanimously on Dec. 8 to buy 188.8 acres for $6.28 million through the Environmental Lands Acquisition and Management Program (ELAMP), funded by Penny for Pasco. The land sits between SR 52 and Crews Lake Wilderness Park, east of US 41.",
+        "address": "Between SR 52 and Crews Lake Wilderness Park, east of US 41",
+        "zip": "",
+        "locationPending": true,
+        "firstReported": "2026-12-30",
+        "lastUpdated": "2026-12-30",
+        "sourceUrl": "https://www.tampabaybeacons.com/2026/12/21/pasco-approves-63-million-purchase-of-189-acres-for-conservation/",
+        "postUrl": "/pasco-growth/2026-12-30/"
       }
     }
   ]
