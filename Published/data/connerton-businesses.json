@@ -2260,5 +2260,31 @@
     },
     "featured": false,
     "approved": true
+  },
+  {
+    "businessName": "All Coast Roofing LLC",
+    "category": "Home Services & Trades (Ie: HVAC, Plumbing, Handyman, Electrician, Etc.)",
+    "description": "GAF Certified, family-owned roofer in Brooksville, FL. Shingle, metal, TPO and coatings across 8 counties. FL Lic. CCC1331601 & CRC1336442.",
+    "ownerName": "Chris Walters",
+    "address": "",
+    "phone": "(352) 585-2210",
+    "email": "chriswalters@allcoastroofingllc.com",
+    "website": "https://allcoastroofingllc.com",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "",
+    "serviceArea": "Hernando, Citrus, Sumter, Pasco, Pinellas, Hillsborough, Marion, Polk counties",
+    "timestamp": "2026-12-31T13:08:46.169Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": false,
+      "firstResponder": false,
+      "connertonResident": false
+    },
+    "featured": false,
+    "approved": true
   }
 ]
