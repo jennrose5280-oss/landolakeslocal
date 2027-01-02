@@ -2286,5 +2286,31 @@
     },
     "featured": false,
     "approved": true
+  },
+  {
+    "businessName": "Baylife Water Filtration Solutions",
+    "category": "Home Services & Trades (Ie: HVAC, Plumbing, Handyman, Electrician, Etc.)",
+    "description": "Family-owned water treatment for homes on city water and private wells. Free in-home water test, water softeners, whole-home filters and reverse osmosis drinking water systems.",
+    "ownerName": "Sam Ahmed",
+    "address": "",
+    "phone": "(656) 232-0123",
+    "email": "hello@baylifeh2o.com",
+    "website": "https://baylifeh2o.com",
+    "facebook": "",
+    "logoUrl": "",
+    "instagram": "",
+    "serviceArea": "Land O' Lakes and all of Pasco County, plus Hernando, Hillsborough, Pinellas, Bradenton and Sarasota",
+    "timestamp": "2027-01-01T23:55:03.442Z",
+    "badges": {
+      "connertonResident": false,
+      "heroOwned": false
+    },
+    "discounts": {
+      "militaryVeteran": true,
+      "firstResponder": true,
+      "connertonResident": true
+    },
+    "featured": false,
+    "approved": true
   }
 ]
